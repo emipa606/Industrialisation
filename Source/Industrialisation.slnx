@@ -6,4 +6,44 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="Industrialisation/Industrialisation.csproj" />
+  <Folder Name="/XML/1.7/Defs/RecipeDefs/">
+    <File Path="../1.7/Defs/RecipeDefs/Recipes_Ind.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/TerrainDefs/">
+    <File Path="../1.7/Defs/TerrainDefs/Terrain_Floors_Ind.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/SoundDefs/">
+    <File Path="../1.7/Defs/SoundDefs/Sounds_PlasmaDrill_Ind.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/WorkGiverDefs/">
+    <File Path="../1.7/Defs/WorkGiverDefs/WorkGivers_Ind.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ResearchProjectDefs/">
+    <File Path="../1.7/Defs/ResearchProjectDefs/ResearchProjects_Ind.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/TraderKindDefs/">
+    <File Path="../1.7/Defs/TraderKindDefs/TraderKinds_Ind.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/Ind_Messages.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/JobDefs/">
+    <File Path="../1.7/Defs/JobDefs/Jobs_Ind.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs/">
+    <File Path="../1.7/Defs/ThingDefs/Buildings_Base_Ind.xml" />
+    <File Path="../1.7/Defs/ThingDefs/Buildings_Natural_Ind.xml" />
+    <File Path="../1.7/Defs/ThingDefs/Buildings_Power_Ind.xml" />
+    <File Path="../1.7/Defs/ThingDefs/Buildings_Production_Ind.xml" />
+    <File Path="../1.7/Defs/ThingDefs/Items_Resource_Stuff_Ind.xml" />
+    <File Path="../1.7/Defs/ThingDefs/Items_SkydrillerCallmaker.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/Patches_Cupros_Alloy.xml" />
+    <File Path="../1.7/Patches/Patches_Glitter_Tech.xml" />
+    <File Path="../1.7/Patches/Patches_Terrain.xml" />
+  </Folder>
 </Solution>
